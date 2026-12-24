@@ -72,6 +72,10 @@ ACTR/
 ├── README.md
 └── screenshots/
 ```
+## Demo Results
+
+View the [ACTR Demo Results](ACTR_Demo_Results.pdf)
+for individual test scenarios and combined network conditions.
 
 ## Limitations
 
